@@ -1,0 +1,94 @@
+/* Footer Section Styles */
+.footer-section {
+    padding: 40px 20px;
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.footer-section h3 {
+    font-size: 1.5rem;
+    margin-bottom: 25px;
+    color: #ffffff;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.footer-section h3::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 50px;
+    height: 3px;
+    background-color: #3498db;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-section li {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 15px;
+    line-height: 1.5;
+    transition: transform 0.3s ease;
+}
+
+.footer-section li:hover {
+    transform: translateX(5px);
+}
+
+.footer-section li i {
+    color: #3498db;
+    font-size: 1.2rem;
+    margin-right: 15px;
+    width: 20px;
+    text-align: center;
+    margin-top: 3px;
+}
+
+/* Fix for the address formatting */
+.footer-section li:first-child {
+    flex-direction: column;
+}
+
+.footer-section li:first-child i {
+    margin-bottom: 10px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .footer-section {
+        padding: 30px 15px;
+    }
+    
+    .footer-section h3 {
+        font-size: 1.3rem;
+    }
+    
+    .footer-section li {
+        font-size: 0.95rem;
+    }
+}
+
+/* If you want to make the email clickable */
+.footer-section li:nth-child(3) {
+    cursor: pointer;
+}
+
+.footer-section li:nth-child(3):hover {
+    color: #3498db;
+}
+
+/* If you want to make the phone number clickable */
+.footer-section li:nth-child(2) {
+    cursor: pointer;
+}
+
+.footer-section li:nth-child(2):hover {
+    color: #3498db;
+}
